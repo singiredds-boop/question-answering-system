@@ -1,0 +1,8 @@
+transformers
+farm-haystack
+streamlit
+pandas
+jupyter
+matplotlib
+numpy
+pandas
